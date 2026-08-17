@@ -31,16 +31,6 @@
 
 ---
 
-### 📌 Featured Projects
-
-🔹 **Digital Literacy Project**  
-A web-based project focused on promoting digital literacy and awareness.
-
-🔹 **Fundamentals of AI/ML Projects**  
-Projects exploring fundamental concepts of Artificial Intelligence and Machine Learning.
-
----
-
 ### 📚 Beyond Tech
 
 📖 Reading novels  
