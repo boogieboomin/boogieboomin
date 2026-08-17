@@ -1,48 +1,56 @@
-# Hey there, I am Parth Chouhan 👋
+# 👋 Hey there, I’m Parth Chouhan
 
-🎓 CSE Student at VIT Bhopal  
-🚀 Aspiring Software Engineer who enjoys solving problems, building projects, and learning new technologies.
-
----
-
-### ⚡ Tech Stack
-
-- **Languages:** C++, Python, SQL
-- **Web:** HTML, CSS, JavaScript, React.js
-- **Tools:** Git, GitHub, VS Code
+I’m a **CSE student at VIT Bhopal** 🚀
+An aspiring **Software Engineer** who loves solving problems, building projects, and learning new technologies.
 
 ---
 
-### 💻 Currently
+## ⚡ Tech Enthusiast
 
-🔨 Building projects and strengthening my development skills  
-🧠 Improving problem-solving and DSA  
-🌱 Exploring new technologies and development tools
+Passionate about **programming, problem-solving, DSA, and web development**.
 
----
+## 💻 Currently Building
 
-### 🎯 Interests
+Strengthening my development skills through **projects, coding practice, and hands-on learning**.
 
-- Software Development
-- Problem Solving & DSA
-- Web Development
-- AI & Emerging Technologies
-- Technology Communities
+## 📚 Always Learning
 
----
+Exploring new technologies, improving my programming fundamentals, and continuously developing my technical skills.
 
-### 📚 Beyond Tech
+## 🌍 Beyond Code
 
-📖 Reading novels  
-🌍 Following geopolitics and global trends  
-💡 Exploring ideas that connect technology with real-world impact
+I enjoy **reading novels, following geopolitics, and understanding the world beyond technology**.
 
 ---
 
-### 🤝 Let's Connect
+### 🛠️ Tech Stack
 
-[LinkedIn](www.linkedin.com/in/parth-chouhan-8709ab257) • [GitHub](https://github.com/Parth-Chouhan)
+**Languages:**
+`C` `C++` `Python` `SQL`
+
+**Web Development:**
+`HTML` `CSS` `JavaScript` `React.js`
+
+**Tools:**
+`Git` `GitHub` `VS Code`
 
 ---
 
-> Always learning. Always building. Always improving. 🚀
+### 🚀 What I’m Working Towards
+
+* Strengthening **DSA & problem-solving**
+* Building **real-world projects**
+* Improving my **web development skills**
+* Exploring **AI & emerging technologies**
+* Contributing to **technical communities & open source**
+
+---
+
+### 🤝 Connect With Me
+
+🔗 **LinkedIn:** [Parth Chouhan](YOUR_LINKEDIN_URL)
+💻 **GitHub:** [Parth-Chouhan](https://github.com/Parth-Chouhan)
+
+---
+
+> ⚡ Always Learning. Always Building. Always Improving.
