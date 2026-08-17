@@ -74,11 +74,19 @@ I enjoy **reading novels, following geopolitics, and understanding the world aro
 
 ---
 
-🤝 Connect With Me
-<p align="center"> <a href="www.linkedin.com/in/parth-chouhan-8709ab257"> <img src="https://img.shields.io/badge/LinkedIn-Parth%20Chouhan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/> </a> <a href="https://github.com/Parth-Chouhan"> <img src="https://img.shields.io/badge/GitHub-Parth--Chouhan-181717?style=for-the-badge&logo=github&logoColor=white"/> </a> </p>
+## 🤝 Connect With Me
+
 <p align="center">
-⚡ Always Learning. Always Building. Always Improving.
-</p> ```
+
+<a href="https://www.linkedin.com/in/parth-chouhan-8709ab257/">
+<img src="https://img.shields.io/badge/LinkedIn-Parth%20Chouhan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Parth-Chouhan">
+<img src="https://img.shields.io/badge/GitHub-Parth--Chouhan-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</p>
 
 ---
 
