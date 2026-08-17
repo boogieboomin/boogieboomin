@@ -1,56 +1,75 @@
 # 👋 Hey there, I’m Parth Chouhan
 
-I’m a **CSE student at VIT Bhopal** 🚀
-An aspiring **Software Engineer** who loves solving problems, building projects, and learning new technologies.
+I’m a **CSE student at VIT Bhopal** 🚀  
+An aspiring **Software Engineer** who loves solving problems and learning new technologies.
 
 ---
 
-## ⚡ Tech Enthusiast
+<table>
+<tr>
+<td width="25%" align="center">
 
-Passionate about **programming, problem-solving, DSA, and web development**.
+### ⚡ Tech Enthusiast
 
-## 💻 Currently Building
+Passionate about **DSA, programming, web development, and building real-world projects.**
 
-Strengthening my development skills through **projects, coding practice, and hands-on learning**.
+</td>
 
-## 📚 Always Learning
+<td width="25%" align="center">
 
-Exploring new technologies, improving my programming fundamentals, and continuously developing my technical skills.
+### 💻 Currently Building
 
-## 🌍 Beyond Code
+Strengthening my skills through **projects, coding practice, and hands-on development.**
 
-I enjoy **reading novels, following geopolitics, and understanding the world beyond technology**.
+</td>
 
----
+<td width="25%" align="center">
 
-### 🛠️ Tech Stack
+### 📚 Always Learning
 
-**Languages:**
-`C` `C++` `Python` `SQL`
+Exploring new technologies, improving my fundamentals, and becoming a better developer.
 
-**Web Development:**
-`HTML` `CSS` `JavaScript` `React.js`
+</td>
 
-**Tools:**
-`Git` `GitHub` `VS Code`
+<td width="25%" align="center">
 
----
+### 🌍 Beyond Code
 
-### 🚀 What I’m Working Towards
+I enjoy **reading novels, following geopolitics, and understanding the world around me.**
 
-* Strengthening **DSA & problem-solving**
-* Building **real-world projects**
-* Improving my **web development skills**
-* Exploring **AI & emerging technologies**
-* Contributing to **technical communities & open source**
+</td>
+</tr>
+</table>
 
 ---
 
-### 🤝 Connect With Me
+## 🛠️ Tech Stack
 
-🔗 **LinkedIn:** [Parth Chouhan](YOUR_LINKEDIN_URL)
-💻 **GitHub:** [Parth-Chouhan](https://github.com/Parth-Chouhan)
+### Programming
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Web Development
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+### Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ---
 
-> ⚡ Always Learning. Always Building. Always Improving.
+## 🚀 What I’m Working Towards
+
+- 🧠 Strengthening **DSA & problem-solving**
+- 💻 Building **real-world projects**
+- 🌐 Improving my **web development skills**
+- 🤖 Exploring **AI & emerging technologies**
+- 🤝 Contributing to **technical communities & open source**
+
+---
